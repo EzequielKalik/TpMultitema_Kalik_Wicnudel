@@ -10,7 +10,7 @@ export default function App() {
       <Video
         ref={video}
         style={styles.video}
-        source={require('./assets/images/212404_tiny.mp4')}
+        source={require('TpMultitema_Kalik_Wicnudel/assets/images/113565-698386368_tiny.mp4')}
         useNativeControls
         resizeMode={ResizeMode.CONTAIN}
         isLooping
