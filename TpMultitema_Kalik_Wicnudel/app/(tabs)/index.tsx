@@ -10,7 +10,7 @@ export default function HomeScreen() {
       <Video
         ref={video}
         style={styles.video}
-        source={require('@/assets/images/212404_tiny.mp4')}
+        source={require("TpMultitema_Kalik_Wicnudel/app/assets/212404_tiny.mp4")}
         useNativeControls
         resizeMode={ResizeMode.CONTAIN}
         isLooping
